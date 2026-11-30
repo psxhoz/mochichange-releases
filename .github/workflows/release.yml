@@ -1,0 +1,41 @@
+name: Make a release for each new build
+
+# Every time a new MochiChange build lands in builds/, show it on the Releases page too
+# (with the .ipa attached), so the newest version is always one tap away.
+on:
+  push:
+    branches: [main]
+    paths: ["builds/**", "source.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create releases for builds that don't have one yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          newest=$(ls -1 builds/*.ipa | sort -V | tail -1)
+          for ipa in $(ls -1 builds/*.ipa | sort -V); do
+            name=$(basename "$ipa" .ipa)                      # MochiChange-4.1-build23
+            version=$(echo "$name" | sed -E 's/^MochiChange-(.*)-build([0-9]+)$/\1/')
+            build=$(echo "$name" | sed -E 's/^MochiChange-(.*)-build([0-9]+)$/\2/')
+            tag="v$version-build$build"
+            if gh release view "$tag" >/dev/null 2>&1; then
+              echo "$tag already has a release"
+              continue
+            fi
+            notes=$(python3 -c "import json,sys; d=json.load(open('source.json')); v=[x for x in d['apps'][0]['versions'] if str(x['buildVersion'])=='$build']; print(v[0].get('localizedDescription','') if v else '')")
+            latest="--latest=false"
+            [ "$ipa" = "$newest" ] && latest="--latest"
+            gh release create "$tag" "$ipa" --title "MochiChange $version (build $build)" \
+              --notes "${notes:-New version of MochiChange.}
+
+          **Install:** download the .ipa below and open it in Feather, or update MochiChange inside MochiLoad." $latest
+          done
