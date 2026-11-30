@@ -15,6 +15,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "4.2.1",
+          "buildVersion": "25",
+          "date": "2026-11-30T12:49:26Z",
+          "localizedDescription": "MochiChange 4.2.1: if it can't connect, it now tells you why (on cellular data: turn on Airplane Mode or join Wi-Fi) and reconnects by itself when the network changes.",
+          "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.2.1-build25.ipa",
+          "size": 23635006,
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "4.2",
           "buildVersion": "24",
           "date": "2026-11-30T04:10:05Z",
@@ -22,21 +31,12 @@
           "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.2-build24.ipa",
           "size": 23632432,
           "minOSVersion": "17.4"
-        },
-        {
-          "version": "4.1",
-          "buildVersion": "23",
-          "date": "2026-11-30T01:55:05Z",
-          "localizedDescription": "MochiChange 4.1: works with MochiLoad - borrow MochiLoad's pairing in Setup, updates come through MochiLoad.",
-          "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.1-build23.ipa",
-          "size": 27260459,
-          "minOSVersion": "17.4"
         }
       ],
-      "version": "4.2",
-      "versionDate": "2026-11-30T04:10:05Z",
-      "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.2-build24.ipa",
-      "size": 23632432
+      "version": "4.2.1",
+      "versionDate": "2026-11-30T12:49:26Z",
+      "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.2.1-build25.ipa",
+      "size": 23635006
     }
   ],
   "news": []
