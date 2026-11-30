@@ -1,0 +1,34 @@
+{
+  "name": "MochiChange",
+  "identifier": "com.psxhoz.mochichange.source",
+  "iconURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/icon.png",
+  "website": "https://github.com/psxhoz/mochichange-releases",
+  "apps": [
+    {
+      "name": "MochiChange",
+      "bundleIdentifier": "com.psxhoz.mochilocation",
+      "developerName": "Mochi",
+      "subtitle": "Change your location from your iPhone",
+      "localizedDescription": "Teleport, walk, drive or fly anywhere with real roads, lanes, traffic lights, smart parking and safe zones.",
+      "iconURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/icon.png",
+      "tintColor": "#B06BF5",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.0",
+          "buildVersion": "21",
+          "date": "2026-11-29",
+          "localizedDescription": "MochiChange 4.0: MochiWare look with themes and Mochi photos, turn lanes, updates by itself, trip recap, Plan my day.",
+          "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.0-build21.ipa",
+          "size": 27246833,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "version": "4.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.0-build21.ipa",
+      "size": 27246833
+    }
+  ],
+  "news": []
+}
