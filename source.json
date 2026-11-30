@@ -15,6 +15,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "4.2",
+          "buildVersion": "24",
+          "date": "2026-11-30T04:10:05Z",
+          "localizedDescription": "MochiChange 4.2: stops at the line at red lights (never past the crosswalk), Appearance changes apply live, smart parking for searched stores with walk in and walk back, suit-cat look with your own photo for the map dot, clearer pairing steps, Guides page.",
+          "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.2-build24.ipa",
+          "size": 23632432,
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "4.1",
           "buildVersion": "23",
           "date": "2026-11-30T01:55:05Z",
@@ -22,21 +31,12 @@
           "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.1-build23.ipa",
           "size": 27260459,
           "minOSVersion": "17.4"
-        },
-        {
-          "version": "4.0",
-          "buildVersion": "21",
-          "date": "2026-11-29",
-          "localizedDescription": "MochiChange 4.0: MochiWare look with themes and Mochi photos, turn lanes, updates by itself, trip recap, Plan my day.",
-          "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.0-build21.ipa",
-          "size": 27246833,
-          "minOSVersion": "17.4"
         }
       ],
-      "version": "4.1",
-      "versionDate": "2026-11-30T01:55:05Z",
-      "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.1-build23.ipa",
-      "size": 27260459
+      "version": "4.2",
+      "versionDate": "2026-11-30T04:10:05Z",
+      "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.2-build24.ipa",
+      "size": 23632432
     }
   ],
   "news": []
