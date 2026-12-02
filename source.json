@@ -15,6 +15,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "4.3",
+          "buildVersion": "29",
+          "date": "2026-12-02T00:27:39Z",
+          "localizedDescription": "MochiChange 4.3: works on data (connects ahead on Wi-Fi, stays connected, trips wait and carry on if it drops), right on red, busier lots park further out, gas pump stops, drive-thru lanes, walking the aisles inside, Quick runs (gas, drive-thru, coffee, groceries), Drive home then real, Neon/Galaxy/Gold/Cherry themes, arrow map marker, Settings > Connection.",
+          "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.3-build29.ipa",
+          "size": 23774356,
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "4.2.1",
           "buildVersion": "25",
           "date": "2026-11-30T12:49:26Z",
@@ -22,21 +31,12 @@
           "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.2.1-build25.ipa",
           "size": 23635006,
           "minOSVersion": "17.4"
-        },
-        {
-          "version": "4.2",
-          "buildVersion": "24",
-          "date": "2026-11-30T04:10:05Z",
-          "localizedDescription": "MochiChange 4.2: stops at the line at red lights (never past the crosswalk), Appearance changes apply live, smart parking for searched stores with walk in and walk back, suit-cat look with your own photo for the map dot, clearer pairing steps, Guides page.",
-          "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.2-build24.ipa",
-          "size": 23632432,
-          "minOSVersion": "17.4"
         }
       ],
-      "version": "4.2.1",
-      "versionDate": "2026-11-30T12:49:26Z",
-      "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.2.1-build25.ipa",
-      "size": 23635006
+      "version": "4.3",
+      "versionDate": "2026-12-02T00:27:39Z",
+      "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.3-build29.ipa",
+      "size": 23774356
     }
   ],
   "news": []
