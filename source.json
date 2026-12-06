@@ -15,6 +15,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "5.0.1",
+          "buildVersion": "47",
+          "date": "2026-12-06T00:29:20Z",
+          "localizedDescription": "MochiChange 5.0.1: smoother and faster. Removed the full-screen drive view and its speedometers, the chase cam, and the car garage (car models, picking and tuning cars, car sounds, 0-60 test, car pictures on the map). Weather and holiday effects on the map use less power. Everything else stays.",
+          "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-5.0.1-build47.ipa",
+          "size": 34744041,
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "5.0",
           "buildVersion": "46",
           "date": "2026-12-05T23:48:18Z",
@@ -22,21 +31,12 @@
           "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-5.0-build46.ipa",
           "size": 35563783,
           "minOSVersion": "17.4"
-        },
-        {
-          "version": "4.6",
-          "buildVersion": "33",
-          "date": "2026-12-04T23:01:00Z",
-          "localizedDescription": "MochiChange 4.6: live timers in Settings > Connection (how long it's been connected, how long it stays ready on data, and how many days the app signature has left), Smart stay-ready time (until 1 AM) or 6/10/16/24 hours, a heads-up 30 minutes before it stops, and 'good on data till \u2026' on the map.",
-          "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-4.6-build33.ipa",
-          "size": 23997232,
-          "minOSVersion": "17.4"
         }
       ],
-      "version": "5.0",
-      "versionDate": "2026-12-05T23:48:18Z",
-      "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-5.0-build46.ipa",
-      "size": 35563783
+      "version": "5.0.1",
+      "versionDate": "2026-12-06T00:29:20Z",
+      "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-5.0.1-build47.ipa",
+      "size": 34744041
     }
   ],
   "news": []
