@@ -15,6 +15,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "5.1",
+          "buildVersion": "49",
+          "date": "2026-12-08T23:11:48Z",
+          "localizedDescription": "MochiChange 5.1: Smart helpers. Connection check-up that walks you through fixes, picks your spot back up after you swipe the app away, warns before jumps that look fake, fixes stuck trips, battery saver, MochiLoad refresh reminders, routine rules (skips holidays, days off and closed places), late-night drive home, daily back to real, learns places you usually go, store hours, and food and gas stops on long drives. Settings > Smart helpers.",
+          "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-5.1-build49.ipa",
+          "size": 35333875,
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "5.0.1",
           "buildVersion": "47",
           "date": "2026-12-06T00:29:20Z",
@@ -22,21 +31,12 @@
           "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-5.0.1-build47.ipa",
           "size": 34744041,
           "minOSVersion": "17.4"
-        },
-        {
-          "version": "5.0",
-          "buildVersion": "46",
-          "date": "2026-12-05T23:48:18Z",
-          "localizedDescription": "MochiChange 5.0, the big one. Your car: 49 real cars (real 0-60, top speed, grip), paint, wheels, tint, neon underglow, custom plate, a spinning 3D garage, tuning stages 1-3, a 0-60 test on a real straight road, engine sounds, dashboards, headlights and brake lights at night. Driving: chase cam with 3D buildings, a full-screen drive view (next turn with lanes, speed limit, next light), other cars on the map, night cruise, multi-day road trips with gas, meals and hotels, parking styles, parking in your driveway, and a realism score after every trip. Look: launch intro, warp teleports, live weather plus golden hour and night on the map, holiday modes (snow and a Santa hat right now), a theme builder with share codes, 12 new themes and 5 new app icons. Controls: Lock Screen and Dynamic Island with a Stop button, a Home Screen widget, Control Center and Action Button buttons, more Siri commands, and Trip setup before you drive. Plus a Features page to switch anything off, Settings search, your own map buttons, Simple mode and Reset buttons.",
-          "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-5.0-build46.ipa",
-          "size": 35563783,
-          "minOSVersion": "17.4"
         }
       ],
-      "version": "5.0.1",
-      "versionDate": "2026-12-06T00:29:20Z",
-      "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-5.0.1-build47.ipa",
-      "size": 34744041
+      "version": "5.1",
+      "versionDate": "2026-12-08T23:11:48Z",
+      "downloadURL": "https://raw.githubusercontent.com/psxhoz/mochichange-releases/main/builds/MochiChange-5.1-build49.ipa",
+      "size": 35333875
     }
   ],
   "news": []
